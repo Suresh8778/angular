@@ -1,5 +1,21 @@
-<div class="container">
-  <h2>Angular</h2>
-  <h4>{{title}}</h4>
-  <img src="/OIP.jpg">
+<nav class="bg-red-500 fixed w-full top-0">
+  <ul class="flex justify-between items-center py-2">
+    <li class="flex items-center gap-3">
+      <img src="/OIP.jpg" width="80" height="60">
+      <h2>Angular</h2>
+    </li>
+    <li>
+      <h2 class="text-1xl font-bold underline">{{title}}</h2>
+    </li>
+  </ul>
+</nav>
+<div class="mt-15 flex">
+<nav class="h-[calc(100vh-4rem)] top-15 sticky w-3xs min-w-3xs border-1">
+    <ul class="p-2">
+        <li><app-container></app-container></li>
+    </ul>
+</nav>
+<main class="p-3">
+  
+</main>
 </div>

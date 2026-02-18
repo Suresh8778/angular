@@ -1,0 +1,24 @@
+<div id="interpolation">
+    <h3>{{title + 'polation.'}}</h3>
+    <p>{{num1+num2}}</p>
+    <p class="{{greaterErr?'text-green-200':'text-red-700'}}">{{greaterErr?title:num2}}</p>
+    <h5>{{add(num1, num2)}}</h5>
+    <h6>{{user.name}}, {{user.gender === 'M' ?'Male':'Female'}}</h6>
+</div>
+
+<!-- Property Binding -->
+<div>
+    <p [class]="propertyName">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum consequatur impedit rerum reprehenderit, voluptatum fugit error voluptatibus voluptate neque assumenda, dignissimos non officiis doloribus deleniti! Omnis corporis officia quia accusantium.</p>
+</div>
+
+<!-- event binding.. -->
+ <div>
+    <label>user Name:</label>
+    <input type="text" class="usename" [value]="username" (change)="chnageText($event)">
+    <p>Here your Text: {{username}}</p>
+
+    <!-- two way using 'ngModel' -->
+    <label>Email:</label>
+    <input type="name" class="email" [(ngModel)]="email">
+    <p>Here your Text: {{email}}</p>
+ </div>
